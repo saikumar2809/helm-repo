@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  saiapp:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-06-26T08:22:20.548868585Z"
+    description: A Helm chart for Kubernetes
+    digest: 50ebd6e38b313d1cf7f5a2ff2cd0cfd47a26ec4f5413f736fdcb6fce776fcf36
+    name: saiapp
+    type: application
+    urls:
+    - saiapp-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-06-26T08:22:20.548340699Z"
